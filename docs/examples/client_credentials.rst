@@ -122,3 +122,15 @@ Use it like so:
     print(f"Endpoints Belonging to {CLIENT_ID}@clients.auth.globus.org:")
     for ep in tc.endpoint_search(filter_scope="my-endpoints"):
         print(f"[{ep['id']}] {ep['display_name']}")
+
+Transfer Client Listing Example
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The following script combines Client Credentials Authentication with a
+``TransferClient`` health check for two collections. It accepts collection UUIDs
+or collection names from command-line options or environment variables, verifies
+that the client can resolve each collection, and lists one path from each
+collection.
+
+.. literalinclude:: client_credentials_transfer_listing.py
+    :caption: ``client_credentials_transfer_listing.py`` [:download:`download <client_credentials_transfer_listing.py>`]
